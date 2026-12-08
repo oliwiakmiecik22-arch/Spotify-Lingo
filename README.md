@@ -2,6 +2,8 @@
 
 A collaborative educational project exploring language learning through music. This repository is a fork of [Oliwia-ui/Spotify-Lingo](https://github.com/Oliwia-ui/Spotify-Lingo).
 
+The onboarding uses Spotify branding and performer imagery. This repository does not establish an official Spotify affiliation or image licensing; review both before public promotion.
+
 ## Current state
 
 The React client currently routes to three onboarding screens. The repository also contains game code and an Express server with Jamendo search and lyrics endpoints, but the game is not connected to the current client routes. API availability, lyric coverage and the end-to-end game have not been verified.
