@@ -1,17 +1,20 @@
 # Spotify-Lingo 🎵📚
 
-Spotify-Lingo is a small language-learning mini game inspired by Spotify.
+Spotify-Lingo is a collaborative language-learning project inspired by music. This branch currently runs a three-screen onboarding flow. The repository also contains game and Jamendo API code, but the game is not connected to the current frontend routes.
 
-The application allows users to search songs, listen to previews, and practice language skills by filling in missing words from song lyrics.
+## Screens
+
+Desktop and mobile views of the running onboarding screen:
+
+<img src="docs/images/spotify-desktop.webp" alt="Spotify-Lingo welcome screen on desktop" width="640"> <img src="docs/images/spotify-mobile.webp" alt="Spotify-Lingo welcome screen on a mobile device" width="190">
 
 ---
 
-# Features
+# Current scope
 
-• Search songs using the Jamendo API  
-• Play a preview of a song  
-• Mini game: fill the missing word in lyrics  
-• Learn languages through music  
+- Three frontend onboarding screens built with React and Vite.
+- A separate Express server containing Jamendo search and lyrics endpoints.
+- Game code is present but is not linked from the current onboarding routes.
 
 ---
 
